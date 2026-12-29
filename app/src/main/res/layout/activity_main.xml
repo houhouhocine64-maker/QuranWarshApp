@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FDFBF7">
+    <Spinner android:id="@+id/surahSpinner" android:layout_width="match_parent" android:layout_height="48dp" />
+    <ImageView android:id="@+id/pageView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="8dp">
+        <Button android:id="@+id/btnNext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="التالية" />
+        <Button android:id="@+id/btnPlay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginHorizontal="12dp" android:text="تشغيل" />
+        <Button android:id="@+id/btnPrev" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="السابقة" />
+    </LinearLayout>
+</LinearLayout>
